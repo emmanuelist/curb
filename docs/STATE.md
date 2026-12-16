@@ -4,7 +4,7 @@ _Last verified: 2026-10-11, branch `9-preflight`; repo: https://github.com/emman
 
 **Thesis:** A trading key that can't withdraw, and can't trade off Kuru's live order book.
 **Milestone:** M3 · Proof surface done 2026-10-04 (#8; E-038, E-040); now M4 · submitted 2026-10-11, editable until the deadline (E-043) · **Deadline:** 2026-10-13 23:59 ET · 2 days left
-**Next action:** none before the deadline (14 Oct 04:59 GMT+1); the entry is saved and preflight passed (E-043, E-044). Optional: replace Kuru target segment 3 on the form with the corrected sentence in `internal/submission/form.md`. After the deadline, return the demo funds (#61). Curb doesn't enter "One Passkey, Many Keys" (D-035).
+**Next action:** none before the deadline (14 Oct 04:59 GMT+1); the entry is saved and preflight passed (E-043, E-044). Optional: replace Kuru target segment 3 on the form with the corrected sentence in `internal/submission/form.md`. Demo funds returned to the user's wallet on 2026-12-16 (#61, E-045). Curb doesn't enter "One Passkey, Many Keys" (D-035).
 **Blocked on:** Agora's answer on whether a mobile web app counts (#52).
 
 ## Works
@@ -40,7 +40,7 @@ _Last verified: 2026-10-11, branch `9-preflight`; repo: https://github.com/emman
 | What | Network | Address / URL | Last checked |
 |---|---|---|---|
 | **CurbFactory v2** (the app's factory) | Monad mainnet | `0xC3b37bfa0c4496005F01a9E92cD5d285398db000` (verified, exact match) | 2026-10-04 (E-024) |
-| **The user's v2 CurbAccount** | Monad mainnet | `0x59C87e37a9bb219C517f01fd6cB3AdB5Cb7aFDB1` (verified, exact match); Perpl account #5,395 holds 11.847505 AUSD, no position | 2026-10-04 (E-028) |
+| **The user's v2 CurbAccount** | Monad mainnet | `0x59C87e37a9bb219C517f01fd6cB3AdB5Cb7aFDB1` (verified, exact match); Perpl account #5,395 empty; 2.60 MON dust on the contract | 2026-12-16 (E-045) |
 | CurbFactory v1 (Kuru only; the app no longer uses it) | Monad mainnet | `0x633Bf378031d694Bcb8E39E6CF160efD75Af18e8` (verified) | 2026-09-28 (E-016) |
 | The user's v1 CurbAccount | Monad mainnet | `0xf774a7013e1A0325830d5B4D9D45980cc30231BB` (verified; holds nothing) | 2026-10-04 (E-024) |
 | Web app (Vercel project `curb`, root `web/`), from GitHub on merge to `main` (D-016); no Vercel env vars | Monad mainnet | https://curb-jet.vercel.app (D-014) | 2026-10-04 (E-025) |
